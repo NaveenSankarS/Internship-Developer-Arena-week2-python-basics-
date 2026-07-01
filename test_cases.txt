@@ -1,0 +1,36 @@
+Test Case 1
+Input:
+Name: Priya
+Marks: 95
+Expected Grade: A
+
+Test Case 2
+Input:
+Name: Rahul
+Marks: 84
+Expected Grade: B
+
+Test Case 3
+Input:
+Name: Anjali
+Marks: 75
+Expected Grade: C
+
+Test Case 4
+Input:
+Name: Arjun
+Marks: 63
+Expected Grade: D
+
+Test Case 5
+Input:
+Name: Kavin
+Marks: 45
+Expected Grade: F
+
+Validation Test:
+Input: -5
+Expected: Marks must be between 0 and 100.
+
+Input: 120
+Expected: Marks must be between 0 and 100.
